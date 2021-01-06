@@ -15,3 +15,13 @@ http://loinc.org|18185-9  Gestational age
 http://loinc.org|37362-1  XR Bones Views bone Age
 http://loinc.org|11884-4  Gestational age Estimated
 ```
+
+openEHR 
+
+* Gestation https://ckm.openehr.org/ckm/archetypes/1013.1.4763 
+* Body Mass Index : https://arketyper.no/ckm/archetypes/1078.36.2276 
+* Body weight: https://arketyper.no/ckm/archetypes/1078.36.2273
+* Height: https://arketyper.no/ckm/archetypes/1078.36.2274
+* Head circumf : https://arketyper.no/ckm/archetypes/1078.36.1714 
+
+Not ready XR Bones 
